@@ -6,9 +6,9 @@ import { Unity, useUnityContext } from "react-unity-webgl";
 export default function UnityApp() {
   const { unityProvider, isLoaded, loadingProgression } = useUnityContext({
     loaderUrl: "/Build/BuildWeb.loader.js",
-    dataUrl: "/Build/BuildWeb.data.br",
-    frameworkUrl: "/Build/BuildWeb.framework.js.br",
-    codeUrl: "/Build/BuildWeb.wasm.br",
+    dataUrl: "/Build/BuildWeb.data.unityweb",
+    frameworkUrl: "/Build/BuildWeb.framework.js.unityweb",
+    codeUrl: "/Build/BuildWeb.wasm.unityweb",
   });
 
   return (
